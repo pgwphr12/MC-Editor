@@ -19,9 +19,9 @@ References:
 - https://www.minecraft.net/en-us/usage-guidelines
 - https://www.minecraft.net/en-us/article/what-is-minecraft-skin
 
-## Bundled Chromium runtime
+## Downloaded Chromium runtime
 
-The application uses official Electron v45.5.0 Windows x64 binaries (MIT Electron plus Chromium and its third-party components). The original runtime LICENSE and LICENSES.chromium.html are included next to MCEditor.exe. LICENSE-editor-MIT.txt applies only to the editor code, not to all runtime components or Minecraft assets. runtime-provenance.json records the official asset URL and SHA-256. Electron source/releases: https://github.com/electron/electron/releases/tag/v45.5.0 .
+The small launcher downloads official Electron v45.5.0 Windows x64 binaries (MIT Electron plus Chromium and its third-party components). The original runtime LICENSE and LICENSES.chromium.html are provided in the verified runtime cache; the Electron MIT notice is also included next to MCEditor.exe. LICENSE-editor-MIT.txt applies only to the editor code, not to all runtime components or Minecraft assets. runtime-provenance.json records the official asset URL and SHA-256. Electron source/releases: https://github.com/electron/electron/releases/tag/v45.5.0 .
 
 ## MC Editor resource pack support
 
