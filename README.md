@@ -1,6 +1,6 @@
-# MC Editor V1.2.5
+# MC Editor V1.2.6
 
-Windows x64, Linux x64/ARM64, macOS Intel/Apple Silicon용 스킨·Java Edition 리소스팩 편집기 정식 버전입니다. 코드 서명은 포함하지 않습니다. Windows는 **MC-Editor-1.2.5-Windows-x64-Setup.exe**로 설치하세요. Linux/macOS는 해당 ZIP을 사용합니다. 기존1.0.0과 사용자 설정은 유지합니다.
+Windows x64, Linux x64/ARM64, macOS Intel/Apple Silicon용 스킨·Java Edition 리소스팩 편집기 정식 버전입니다. 코드 서명은 포함하지 않습니다. Windows는 **SetUP-Windows-x64.exe**로 설치하세요. Linux/macOS는 해당 ZIP을 사용합니다. 기존1.0.0과 사용자 설정은 유지합니다.
 
 ## 처음 실행과 업데이트
 
@@ -9,6 +9,10 @@ Windows x64, Linux x64/ARM64, macOS Intel/Apple Silicon용 스킨·Java Edition 
 기본 저장소는 https://github.com/pgwphr12/MC-Editor 입니다. 공개 정식 태그(v1.1.1 등)에 동일 버전의 `MC-Editor-1.1.1-Windows-x64.zip`을 첨부해야 합니다. GitHub asset의 SHA-256과 크기,압축 경로와 허용된 파일을 검증합니다. source ZIP은 업데이트 대상으로 선택하지 않습니다. 앱 안의 업데이트 확인에서도 먼저 묻고 받습니다. 서버 연결 실패는 최신이라고 단정하지 않고 현재 버전으로 실행합니다. 게시/업로드는 사용자가 직접 합니다. 업데이트 기능이 없는1.0.0은1.1.0을 한 번 직접 설치해야 합니다.
 
 이번 실행 ZIP은 Chromium을 포함하지 않습니다. 실행기는 보호된 편집기 코드를 내장하고,처음에는 공식 Electron45.5.0/Chromium 실행 환경(약151MiB)을 내려받아 고정 SHA-256과 대조합니다. 이후 캐시를 재사용하여 오프라인에서도 실행합니다. 처음 캐시가 없는 상태는 인터넷이 필요합니다. 취소·검증 실패 시 실행하지 않고 불완전한 파일을 정리합니다. `.pak`·DLL은 `%LOCALAPPDATA%/MCEditor/runtime`, 편집기 app.asar는 같은 폴더의 app 아래에 보관합니다. `--portable-data <폴더>`는 이 캐시 위치를 바꿉니다. 기존 설정 프로필 `%APPDATA%/SkinEditor-EmbeddedChromium`은 보존합니다.
+
+## 1.2.6 설치 파일 이름 호환
+
+Windows 설치본은 `SetUP-Windows-x64.exe`로 제공합니다. 실행 전 확인과 앱 내부 업데이트가 이 이름을 우선 인식하며, 이전 버전식 설치본과 호환 ZIP도 계속 인식합니다. 이전1.2.5 설치본에서 이번1.2.6을 새 버전으로 판정합니다.
 
 ## 1.2.5 레이어와 안정화
 
@@ -104,9 +108,13 @@ Linux 캐시는 XDG_CACHE_HOME/MCEditor(기본 ~/.cache/MCEditor), macOS는 ~/Li
 ## 1.2.3 정식 · 설치와 이전 버전 업데이트
 Windows는 일반 프로그램 설치 마법사(시작/라이선스/위치/설치/완료)로 설치하며 앱 제거/시작 메뉴를 제공합니다. Chromium은 종전처럼 처음 실행 때 검증하여 내려받습니다.
 1.2.2와 이전의 기존 updater는 Setup EXE를 처리할 수 없습니다. GitHub1.2.3 정식 릴리스에는 Setup과 함께 **MC-Editor-1.2.3-Windows-x64.zip**을 반드시 올리세요. 이 호환 ZIP은 기존 flat7파일 구조를 유지합니다. 기존 사용자는 해당 ZIP으로1.2.3에 자동 업데이트할 수 있습니다.
-1.2.3부터 시작 확인과 앱 내부 확인 모두 정확한 버전의 **MC-Editor-<version>-Windows-x64-Setup.exe**를 우선 받고, GitHub asset SHA256/크기/주소를 검증하여 앱이 종료된 뒤 설치 마법사를 엽니다. Setup이 없으면 종전 ZIP 경로를 유지합니다. 릴리스 태그는 v1.2.3 또는1.2.3 같은 안정3자리 숫자 형식이어야 합니다. 설치 중 기존 사용자 설정/PNG/팩을 보존하고 성공 시 이전 EXE 하나만 백업합니다.
+1.2.3부터 시작 확인과 앱 내부 확인 모두 **SetUP-Windows-x64.exe**를 우선 받고(기존 버전식 설치본 이름도 허용), GitHub asset SHA256/크기/주소를 검증하여 앱이 종료된 뒤 설치 마법사를 엽니다. Setup이 없으면 종전 ZIP 경로를 유지합니다. 릴리스 태그는 v1.2.3 또는1.2.3 같은 안정3자리 숫자 형식이어야 합니다. 설치 중 기존 사용자 설정/PNG/팩을 보존하고 성공 시 이전 EXE 하나만 백업합니다.
 1.2.3-test의 시작 updater는 prerelease 문자열을 처리하지 못할 수 있으므로 테스트본 사용자는 정식 Setup으로 수동 설치할 수 있습니다. 테스트본의 앱 내부 업데이트 확인은 안정 버전을 구분합니다.
 
 
 ### 1.2.3 Setup 개선본
 버전은1.2.3으로 유지합니다. 완료 화면에 실행과 바탕 화면 바로가기 만들기를 각각 체크할 수 있고, 두 항목은 기본 체크됩니다. 체크박스는 현재 설치 언어의 짧은 문구만 표시합니다. 바로가기는 현재 사용자 바탕 화면에 만들며 제거 시 해당 설치 위치를 가리키는 바로가기만 정리합니다. 이미1.2.3이면 같은 버전으로 자동 갱신되지 않으므로 개선 Setup을 직접 실행하세요.
+
+### GitHub 설치 파일 이름
+
+업로드할 Windows 설치 파일 이름은 **SetUP-Windows-x64.exe**입니다. 릴리스 태그(v1.2.6)로 버전을 판정합니다. 파일의 GitHub SHA-256·크기·주소 검증은 유지합니다. 이전 updater는 이 고정 이름을 인식하지 못할 수 있으므로, 기존 사용자에게는 새 Setup 수동 설치를 안내하거나 같은 릴리스에 버전식 호환 ZIP도 첨부하세요. 설치 파일 이름만 바꿔도 이전 EXE의 업데이트 코드가 고쳐지지는 않습니다.
